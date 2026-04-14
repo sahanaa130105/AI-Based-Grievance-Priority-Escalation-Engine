@@ -1,0 +1,100 @@
+0
+rievance_text,category,priority,escalation,department
+"My internet connection in the computer lab is not working since yesterday",Technical,Medium,No,IT Support
+"The hostel water supply has been cut off for 3 days and we cannot bathe or drink",Hostel,Critical,Yes,Hostel Office
+"My scholarship amount has not been credited to my account for 2 months",Finance,High,Yes,Accounts
+"The classroom projector is broken and lectures cannot proceed",Academic,Medium,No,Academic Cell
+"There is a dangerous electrical wire exposed in the corridor near block B",Safety,Critical,Yes,Safety/Security Team
+"My exam hall ticket has not been issued and my exam is tomorrow",Examination,Critical,Yes,Exam Cell
+"The transport bus is always late by 30 minutes causing us to miss morning classes",Transport,Medium,No,Transport Office
+"The admin office is not responding to my fee waiver application submitted 3 weeks ago",Administration,High,Yes,Admin Office
+"The roof of our hostel room is leaking badly during rain",Infrastructure,High,Yes,Maintenance
+"My attendance is wrongly marked absent for 10 days I was present",Academic,High,Yes,Academic Cell
+"The WiFi password keeps changing and no one informs us",Technical,Low,No,IT Support
+"Our hostel mess food quality is very poor and unhygienic",Hostel,High,Yes,Hostel Office
+"I have not received my stipend for the internship program this semester",Finance,High,Yes,Accounts
+"The library books I need are always unavailable or damaged",Academic,Low,No,Academic Cell
+"Street lights near the campus are not working making it unsafe at night",Safety,High,Yes,Safety/Security Team
+"My internal marks are not updated on the portal even after a month",Examination,Medium,No,Exam Cell
+"The college bus route does not cover my area and I have to walk 3 km",Transport,Medium,No,Transport Office
+"My bonafide certificate request has been pending for over a month",Administration,Medium,No,Admin Office
+"The basketball court has broken flooring that caused multiple students to fall",Infrastructure,High,Yes,Maintenance
+"My project guide is not available and not responding to emails",Academic,Medium,No,Academic Cell
+"The hostel elevator is out of order and I have to carry heavy luggage to 5th floor",Hostel,Medium,No,Hostel Office
+"I was charged extra fees without any explanation",Finance,High,Yes,Accounts
+"The computer lab software is outdated and not suitable for our coursework",Technical,Medium,No,IT Support
+"There is a gas leak smell near the hostel kitchen and it is very dangerous",Safety,Critical,Yes,Safety/Security Team
+"My exam result has not been published even after 3 months",Examination,High,Yes,Exam Cell
+"The college bus driver is reckless and drives at high speed endangering students",Transport,Critical,Yes,Transport Office
+"My leave application was rejected without any reason given",Administration,Medium,No,Admin Office
+"The college canteen is very unhygienic and several students got food poisoning",Safety,Critical,Yes,Safety/Security Team
+"The air conditioning in the computer lab is not working during summer",Technical,Low,No,IT Support
+"My hostel room allocation is wrong and I was given a room already occupied",Hostel,Medium,No,Hostel Office
+"My tuition fee receipt was not issued after payment",Finance,Medium,No,Accounts
+"The professor is biased and giving lower marks to certain students unfairly",Academic,High,Yes,Academic Cell
+"The campus CCTV cameras are broken and there is no security at night",Safety,High,Yes,Safety/Security Team
+"My provisional certificate has a spelling mistake in my name",Examination,Medium,No,Exam Cell
+"The bus timings conflict with my last period class and I miss the bus daily",Transport,Medium,No,Transport Office
+"My scholarship renewal documents were lost by the admin office",Finance,High,Yes,Accounts
+"There is no ramp for wheelchair users in the main building",Infrastructure,High,Yes,Maintenance
+"The hostel warden is harassing students and using abusive language",Hostel,Critical,Yes,Hostel Office
+"I cannot login to the student portal and assignment submission deadline is tomorrow",Technical,High,Yes,IT Support
+"My mark sheet has an error in my subject scores",Examination,High,Yes,Exam Cell
+"The drinking water purifier in our hostel block is broken since weeks",Hostel,High,Yes,Hostel Office
+"My identity card request has not been processed for over 2 months",Administration,Low,No,Admin Office
+"The lab equipment is broken and we cannot complete our practical exams",Academic,High,Yes,Academic Cell
+"A student was physically assaulted near the hostel and no action was taken",Safety,Critical,Yes,Safety/Security Team
+"The college bus schedule is not available online and is confusing",Transport,Low,No,Transport Office
+"My fee challan is showing wrong amount and I cannot pay",Finance,Medium,No,Accounts
+"The classroom benches are broken and uncomfortable",Infrastructure,Low,No,Maintenance
+"My name was missing from the exam attendance sheet",Examination,High,Yes,Exam Cell
+"The printer in the department is always broken during assignment submission time",Technical,Medium,No,IT Support
+"The hostel common room TV is broken since months and no one repairs it",Hostel,Low,No,Hostel Office
+"I need urgent financial assistance my father lost his job and I cannot pay fees",Finance,Critical,Yes,Accounts
+"The department head is not addressing student complaints repeatedly raised",Academic,High,Yes,Academic Cell
+"There is open drainage near the girls hostel causing bad smell and disease risk",Safety,High,Yes,Safety/Security Team
+"My degree certificate was issued with wrong year of passing",Examination,High,Yes,Exam Cell
+"The college transport system is highly inefficient with no tracking system",Transport,Medium,No,Transport Office
+"My transfer certificate is not being issued despite multiple requests",Administration,High,Yes,Admin Office
+"The campus road has large potholes and is very dangerous for vehicles",Infrastructure,High,Yes,Maintenance
+"Sexual harassment occurred in the classroom and no one took action",Safety,Critical,Yes,Safety/Security Team
+"The server is down repeatedly and online exams cannot be conducted",Technical,Critical,Yes,IT Support
+"My hostel fee receipt shows incorrect amount charged",Finance,Medium,No,Accounts
+"The academic calendar was changed without any prior notice",Academic,Medium,No,Academic Cell
+"Fire extinguishers in the labs are empty and no one refills them",Safety,High,Yes,Safety/Security Team
+"My practical exam was conducted without adequate equipment",Examination,High,Yes,Exam Cell
+"The bus driver refused to allow students during heavy rain",Transport,High,Yes,Transport Office
+"My no objection certificate request has been pending for 3 months",Administration,Medium,No,Admin Office
+"The hostel toilets are extremely dirty and not cleaned regularly",Hostel,High,Yes,Hostel Office
+"The college website is down and I cannot access important academic resources",Technical,Medium,No,IT Support
+"My sports scholarship application has not been processed",Finance,Medium,No,Accounts
+"A student is continuously being bullied and threatened by a group",Safety,Critical,Yes,Safety/Security Team
+"The projector and sound system in auditorium are broken",Infrastructure,Medium,No,Maintenance
+"My academic backlog clearance application was rejected unfairly",Academic,High,Yes,Academic Cell
+"Exam timetable was released very late and conflicts with other department exams",Examination,Medium,No,Exam Cell
+"The bus is overcrowded with no space and students are forced to stand for hours",Transport,High,Yes,Transport Office
+"My migration certificate is needed urgently for admission elsewhere",Administration,High,Yes,Admin Office
+"The street near campus has no speed breakers and accidents happen regularly",Safety,High,Yes,Safety/Security Team
+"My email account was hacked and I cannot access university resources",Technical,High,Yes,IT Support
+"The hostel ceiling fan in my room is loose and could fall anytime dangerously",Hostel,Critical,Yes,Hostel Office
+"My educational loan documents submitted to admin are missing",Finance,High,Yes,Accounts
+"The professor is absent repeatedly and syllabus is not covered before exams",Academic,High,Yes,Academic Cell
+"My hall ticket has wrong subject codes and I might write wrong exam",Examination,Critical,Yes,Exam Cell
+"The college bus broke down midway and students were stranded on highway",Transport,Critical,Yes,Transport Office
+"My application for hostel room change was denied multiple times",Hostel,Medium,No,Hostel Office
+"The washrooms near the examination hall are locked during exam time",Infrastructure,High,Yes,Maintenance
+"The department is not providing internship certificates as promised",Academic,Medium,No,Academic Cell
+"My college ID was deactivated without reason and I cannot enter campus",Administration,High,Yes,Admin Office
+"There is a theft incident in the hostel and no security action taken",Safety,High,Yes,Safety/Security Team
+"The classroom is too hot with no fans or AC working properly",Infrastructure,Medium,No,Maintenance
+"My result is withheld due to fee default but fee was already paid",Finance,High,Yes,Accounts
+"The library is closed during exam preparation time when we need it most",Academic,High,Yes,Academic Cell
+"My registration for next semester was not processed on time",Examination,High,Yes,Exam Cell
+"The college bus has no emergency exit and windows are broken",Safety,High,Yes,Transport Office
+"My original documents submitted during admission are not returned",Administration,High,Yes,Admin Office
+"The hostel common bathroom has no hot water during winter months",Hostel,Medium,No,Hostel Office
+"Ragging is happening in our hostel block and seniors are threatening juniors",Safety,Critical,Yes,Safety/Security Team
+"The online assignment portal crashes every time I try to submit",Technical,High,Yes,IT Support
+"My bonafide certificate has errors and I need it urgently for visa application",Administration,High,Yes,Admin Office
+"The department notice board information is always outdated and misleading",Academic,Low,No,Academic Cell
+"My exam re-evaluation request has not been addressed in 4 months",Examination,High,Yes,Exam Cell
